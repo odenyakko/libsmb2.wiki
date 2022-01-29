@@ -1,0 +1,9 @@
+mkdir build
+cd build
+cmake -G "Visual Studio 16 2019" .. ^
+ -DBUILD_SHARED_LIBS=1 ^
+ -DCMAKE_POLICY_DEFAULT_CMP0091=NEW -DCMAKE_MSVC_RUNTIME_LIBRARY="MultiThreaded$<$<CONFIG:Debug>:Debug>" ^
+ -DCMAKE_INCLUDE_PATH="C:\Program Files\MIT\Kerberos\include" ^
+ -DCMAKE_LIBRARY_PATH:String="C:\Program Files\MIT\Kerberos\lib\amd64" ^
+ -DHAVE_MIT_KERBEROS=ON
+
